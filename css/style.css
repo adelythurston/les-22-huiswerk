@@ -1,0 +1,8 @@
+/* Bootstrap override */
+.navbar {
+    background-color: #1f4e79 !important;
+}
+
+footer {
+    min-height: 200px;
+}
